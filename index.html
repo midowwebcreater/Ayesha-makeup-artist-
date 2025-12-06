@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7eff6" />
+  <meta name="description" content="Ayesha Bridal Makeup Artist – Nagpur. Bespoke bridal & event makeup with premium, mobile-friendly booking experience." />
+  <meta name="keywords" content="Ayesha Bridal Makeup Artist, Nagpur Makeup, Bridal Makeup, Party Makeup, Saree Draping, Beauty, Salon, Book on WhatsApp" />
+
+  <title>Ayesha Bridal Makeup Artist – Nagpur</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles -->
+  <style>
+    :root{
+      --bg: #fff;
+      --surface: #ffffff;
+      --soft: #f7eff6;     /* pastel blush */
+      --soft-2: #f2e7f0;
+      --accent: #a86ba8;   /* mauve */
+      --accent-2: #8b4d8b; /* deeper mauve */
+      --gold: #c9a46b;
+      --text: #1a1a1a;
+      --muted: #5b5b5b;
+      --shadow: 0 12px 30px rgba(168, 107, 168, 0.1);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --max: 1100px;
+    }
+
+    *{ box-sizing: border-box; }
+    html, body{ height: 100%; }
+    body{
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background:
+        radial-gradient(1200px 500px at 100% -50%, #fff 30%, var(--soft) 100%),
+        radial-gradient(800px 500px at -20% 120%, #fff 40%, var(--soft-2) 100%);
+    }
+
+    /* Utility */
+    .container{ max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    .grid{ display: grid; gap: 24px; }
+    .btn{
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 10px; text-decoration: none; cursor: pointer;
+      padding: 12px 18px; border-radius: var(--radius-md);
+      font-weight: 600; transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease;
+      box-shadow: var(--shadow);
+    }
+    .btn-primary{ background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; }
+    .btn-primary:hover{ transform: translateY(-1px); }
+    .btn-ghost{ background: #fff; color: var(--accent-2); border: 1px solid #eee; }
+    .shield{ border: 1px solid rgba(0,0,0,0.06); background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+
+    /* Header/Nav */
+    header{
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: saturate(180%) blur(10px);
+      background: rgba(255,255,255,0.7);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+    .nav{
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 68px;
+    }
+    .brand{
+      display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text);
+    }
+    .brand .mark{
+      width: 40px; height: 40px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--soft), #fff);
+      border: 1px solid rgba(0,0,0,0.06);
+      display: grid; place-items: center; box-shadow: var(--shadow);
+    }
+    .brand .title{ font-family: "Playfair Display", serif; font-weight: 700; font-size: 18px; letter-spacing: .2px; }
+    .nav-actions{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+    /* Hero */
+    .hero{
+      padding: 70px 0 30px;
+    }
+    .hero .wrap{
+      display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px;
+    }
+    .eyebrow{ color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; font-size: 12px; }
+    h1{
+      font-family: "Playfair Display", serif;
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 10px 0 12px;
+    }
+    .subtitle{ color: var(--muted); font-size: 16px; max-width: 620px; }
+    .cta{ display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+
+    .hero-card{
+      padding: 18px; border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #fff, var(--soft));
+      border: 1px solid rgba(0,0,0,0.06); box-shadow: var(--shadow);
+    }
+    .hero-card h3{
+      font-family: "Playfair Display", serif; margin: 0 0 8px; font-size: 20px;
+    }
+    .hero-list{ display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+    .chip{
+      background: #fff; border: 1px solid rgba(0,0,0,0.06);
+      border-radius: 999px; padding: 8px 12px; font-size: 14px;
+      display: inline-flex; align-items: center; gap: 8px; color: var(--text);
+    }
+
+    /* Section */
+    section{ padding: 50px 0; }
+    .section-title{
+      font-family: "Playfair Display", serif; font-size: 28px; margin: 0 0 10px;
+    }
+    .section-sub{ color: var(--muted); margin-bottom: 22px; }
+
+    /* Portfolio */
+    .portfolio{
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    }
+    .tile{
+      aspect-ratio: 4 / 5; border-radius: var(--radius-md); overflow: hidden;
+      background: linear-gradient(135deg, #fdfbff, #f8f3fa);
+      border: 1px solid rgba(0,0,0,0.06);
+      position: relative;
+    }
+    .tile::after{
+      content: ""; position: absolute; inset: 0;
+      background: radial-gradient(300px 80px at 50% -10%, rgba(255,255,255,0.9), rgba(255,255,255,0) 60%);
+    }
+    .tile .label{
+      position: absolute; bottom: 10px; left: 10px;
+      background: rgba(255,255,255,0.8); backdrop-filter: blur(4px);
+      padding: 6px 10px; border-radius: 8px; font-size: 12px; color: var(--muted);
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    /* Cards */
+    .cards{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card{ padding: 18px; border-radius: var(--radius-lg); background: #fff; border: 1px solid rgba(0,0,0,0.06); box-shadow: var(--shadow); }
+    .card h4{ margin: 0 0 8px; font-family: "Playfair Display", serif; }
+    .card p{ margin: 0; color: var(--muted); }
+
+    /* Why */
+    .why{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .why .point{ display: flex; gap: 12px; padding: 14px; border-radius: var(--radius-md); background: #fff; border: 1px solid rgba(0,0,0,0.06); box-shadow: var(--shadow); }
+    .icon{
+      width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--soft), #fff); border: 1px solid rgba(0,0,0,0.06);
+      color: var(--accent-2); font-weight: 700;
+    }
+
+    /* Location */
+    .map{
+      height: 260px; border-radius: var(--radius-lg);
+      border: 1px solid rgba(0,0,0,0.08); background:
+        repeating-linear-gradient(45deg, #faf7fb, #faf7fb 10px, #f5eef6 10px, #f5eef6 20px);
+      display: grid; place-items: center; color: var(--muted);
+      box-shadow: var(--shadow);
+    }
+
+    /* Services placeholder */
+    .placeholder{
+      border: 2px dashed rgba(168,107,168,0.25);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      background: #fff;
+      color: var(--muted);
+      box-shadow: var(--shadow);
+    }
+
+    /* Footer */
+    footer{
+      padding: 40px 0; border-top: 1px solid rgba(0,0,0,0.06);
+      color: var(--muted);
+    }
+    .foot{
+      display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px;
+    }
+    .social{ display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* Responsive */
+    @media (max-width: 960px){
+      .hero .wrap{ grid-template-columns: 1fr; }
+      .portfolio{ grid-template-columns: repeat(2, 1fr); }
+      .cards{ grid-template-columns: repeat(2, 1fr); }
+      .why{ grid-template-columns: 1fr; }
+      .foot{ grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px){
+      .portfolio{ grid-template-columns: 1fr; }
+      .cards{ grid-template-columns: 1fr; }
+      .cta .btn{ width: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">
+        <span class="mark">💖</span>
+        <span class="title">Ayesha Bridal Makeup Artist – Nagpur</span>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="https://www.instagram.com/ayesha_bridal_makeup_artist" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn btn-primary" href="https://wa.me/918087418867" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Bespoke bridal & event makeup by Ayesha</div>
+          <h1>Elegance, Precision, and Timeless Bridal Beauty</h1>
+          <p class="subtitle">
+            Flawless finishes and traditional looks curated for your big day. Explore our portfolio,
+            book instantly on WhatsApp, and experience premium care with a professional touch.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="https://wa.me/918087418867" target="_blank" rel="noopener">Book Appointment</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/ayesha_bridal_makeup_artist" target="_blank" rel="noopener">View Portfolio</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>What you get</h3>
+          <div class="hero-list">
+            <span class="chip">✨ Bridal & Party Makeup</span>
+            <span class="chip">💇 Hair Styling & Draping</span>
+            <span class="chip">📍 Nagpur-based Studio</span>
+            <span class="chip">📲 Instant WhatsApp Booking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Portfolio highlights</h2>
+      <p class="section-sub">See recent bridal transformations and flawless finishes. Full gallery on Instagram.</p>
+
+      <div class="portfolio">
+        <!-- Decorative tiles (replace with images later) -->
+        <div class="tile"><span class="label">Bridal Glam</span></div>
+        <div class="tile"><span class="label">Traditional Red</span></div>
+        <div class="tile"><span class="label">Elegant Minimal</span></div>
+      </div>
+
+      <div style="margin-top:16px;">
+        <a class="btn btn-ghost" href="https://www.instagram.com/ayesha_bridal_makeup_artist" target="_blank" rel="noopener">Open Instagram Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking">
+    <div class="container">
+      <h2 class="section-title">Book instantly</h2>
+      <p class="section-sub">Secure your slot in seconds. We confirm quickly on WhatsApp.</p>
+      <div class="grid" style="grid-template-columns: 1fr .7fr;">
+        <div class="shield" style="padding:18px;">
+          <h3 style="margin:0 0 10px; font-family:'Playfair Display', serif;">WhatsApp booking</h3>
+          <p class="section-sub" style="margin:0 0 12px;">Tap the button below to chat and confirm your appointment.</p>
+          <a class="btn btn-primary" href="https://wa.me/918087418867" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+        <div class="shield" style="padding:18px;">
+          <h3 style="margin:0 0 10px; font-family:'Playfair Display', serif;">Quick info</h3>
+          <ul style="margin:0; padding-left:18px; color:var(--muted)">
+            <li>Available for bridal, party & occasion makeup</li>
+            <li>Hair styling and saree draping on request</li>
+            <li>Nagpur location (exact address to be added)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section id="location">
+    <div class="container">
+      <h2 class="section-title">Location</h2>
+      <p class="section-sub">We’re based in Nagpur. Map will be embedded once the address is shared.</p>
+      <div class="map">Map placeholder — Google Map embed here</div>
+    </div>
+  </section>
+
+  <!-- Packages & Offers -->
+  <section id="packages">
+    <div class="container">
+      <h2 class="section-title">Packages & offers</h2>
+      <p class="section-sub">Curated bundles for a seamless beauty experience.</p>
+      <div class="cards">
+        <div class="card">
+          <h4>Bridal Signature</h4>
+          <p>Makeup + Hair Styling + Saree Draping</p>
+          <div style="margin-top:12px;">
+            <a class="btn btn-ghost" href="https://wa.me/918087418867" target="_blank" rel="noopener">Enquire</a>
+          </div>
+        </div>
+        <div class="card">
+          <h4>Party Elegance</h4>
+          <p>Event Makeup + Light Hair Styling</p>
+          <div style="margin-top:12px;">
+            <a class="btn btn-ghost" href="https://wa.me/918087418867" target="_blank" rel="noopener">Enquire</a>
+          </div>
+        </div>
+        <div class="card">
+          <h4>Festive Glow</h4>
+          <p>Special occasion look + Add-ons available</p>
+          <div style="margin-top:12px;">
+            <a class="btn btn-ghost" href="https://wa.me/918087418867" target="_blank" rel="noopener">Enquire</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services placeholder (to be filled later) -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Services</h2>
+      <div class="placeholder">
+        Services & price list will be added here (Bridal, Party & Event Makeup, Hair Styling, Draping, Facials, Waxing, Mehendi, Nail Art).
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Clients Love Us -->
+  <section id="why">
+    <div class="container">
+      <h2 class="section-title">Why clients love us</h2>
+      <div class="why">
+        <div class="point">
+          <div class="icon">📱</div>
+          <div>
+            <strong>Mobile-friendly experience</strong>
+            <p class="section-sub" style="margin:4px 0 0;">Elegant design that works beautifully on phones and desktops.</p>
+          </div>
+        </div>
+        <div class="point">
+          <div class="icon">⭐</div>
+          <div>
+            <strong>Professional image</strong>
+            <p class="section-sub" style="margin:4px 0 0;">Premium presentation that builds trust and credibility.</p>
+          </div>
+        </div>
+        <div class="point">
+          <div class="icon">🔍</div>
+          <div>
+            <strong>Better visibility</strong>
+            <p class="section-sub" style="margin:4px 0 0;">Optimized structure ready for search and discovery.</p>
+          </div>
+        </div>
+        <div class="point">
+          <div class="icon">⚡</div>
+          <div>
+            <strong>Quick booking</strong>
+            <p class="section-sub" style="margin:4px 0 0;">One-tap WhatsApp booking and fast confirmations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="brand">
+          <span class="mark">💖</span>
+          <span class="title">Ayesha Bridal Makeup Artist</span>
+        </div>
+        <p style="margin:8px 0 0;">Nagpur • DM for bookings • Classes available</p>
+        <div class="social" style="margin-top:12px;">
+          <a class="btn btn-ghost" href="https://www.instagram.com/ayesha_bridal_makeup_artist" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-primary" href="https://wa.me/918087418867" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <p style="margin:0 0 10px;">Quick links</p>
+        <div class="social">
+          <a class="btn btn-ghost" href="#portfolio">Portfolio</a>
+          <a class="btn btn-ghost" href="#booking">Booking</a>
+          <a class="btn btn-ghost" href="#packages">Packages</a>
+          <a class="btn btn-ghost" href="#services">Services</a>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="margin-top:22px; font-size:12px; color: #888;">
+      © 2025 Ayesha Bridal Makeup Artist. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Minimal JS (optional: smooth scroll for in-page links) -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
